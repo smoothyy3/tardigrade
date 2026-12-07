@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+    message: "If you use this software, please cite it as below."
+    type: software
+    title: "tardigrade"
+    abstract: "A terminal-based simulation of a growing, self-healing neural cellular automaton written in Go with embedded neural weights."
+    authors:
+      - family-names: "Möbes"
+        given-names: "Jonas"
+        orcid: "https://orcid.org/0009-0003-9947-3990"
+        affiliation: "Offenburg University of Applied Sciences"
+    repository-code: "https://github.com/smoothyy3/tardigrade"
+    url: "https://smoothyy3.github.io"
+    license: MIT
+    keywords:
+      - neural-cellular-automata
+      - artificial-life
+      - machine-learning
+      - go
